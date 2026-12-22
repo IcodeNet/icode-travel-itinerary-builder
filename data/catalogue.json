@@ -1,0 +1,594 @@
+{
+  "operator": "Little Meltemi Holidays",
+  "note": "Fictional data for a demo. The operator, the islands, the products and the prices are all invented.",
+  "currency": "GBP",
+  "money_unit": "pence",
+  "child_ages": "Children aged 2 to 11 pay the child price where there is one. Under-2s go free on excursions.",
+  "products": [
+    {
+      "id": "STAY-01",
+      "kind": "stay",
+      "name": "Harbour Rooms",
+      "island": "Kyranos",
+      "price_pence": 9500,
+      "price_basis": "per room per night",
+      "capacity": 2,
+      "rooms_available": 6,
+      "step_free": true,
+      "interests": [
+        "food"
+      ],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "Simple double rooms above the harbour cafes, with a lift."
+    },
+    {
+      "id": "STAY-02",
+      "kind": "stay",
+      "name": "Sandbar Apartments",
+      "island": "Kyranos",
+      "price_pence": 14500,
+      "price_basis": "per room per night",
+      "capacity": 4,
+      "rooms_available": 4,
+      "step_free": false,
+      "interests": [
+        "beach",
+        "family"
+      ],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "Four-person apartments on the beach, up a flight of steps."
+    },
+    {
+      "id": "STAY-03",
+      "kind": "stay",
+      "name": "Fig Garden Villa",
+      "island": "Kyranos",
+      "price_pence": 32000,
+      "price_basis": "per room per night",
+      "capacity": 6,
+      "rooms_available": 1,
+      "step_free": true,
+      "interests": [
+        "beach",
+        "family"
+      ],
+      "season": {
+        "start": "05-15",
+        "end": "09-30"
+      },
+      "description": "A single-storey villa for up to six, ten minutes' walk from the sand."
+    },
+    {
+      "id": "XFER-01",
+      "kind": "transfer",
+      "name": "Kyranos port taxi",
+      "island": "Kyranos",
+      "price_pence": 3500,
+      "price_basis": "per vehicle per journey",
+      "capacity": 4,
+      "step_free": false,
+      "interests": [],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "A car from the ferry port to your stay, up to four people."
+    },
+    {
+      "id": "XFER-02",
+      "kind": "transfer",
+      "name": "Kyranos accessible minibus",
+      "island": "Kyranos",
+      "price_pence": 6000,
+      "price_basis": "per vehicle per journey",
+      "capacity": 8,
+      "step_free": true,
+      "interests": [],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "A minibus with a ramp, up to eight people."
+    },
+    {
+      "id": "EXC-01",
+      "kind": "excursion",
+      "name": "Sunbed beach day",
+      "island": "Kyranos",
+      "price_pence": 2500,
+      "child_price_pence": 1200,
+      "price_basis": "per person",
+      "min_age": 0,
+      "capacity": 20,
+      "step_free": true,
+      "interests": [
+        "beach",
+        "family"
+      ],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "A day on the sand with sunbeds, a parasol and lunch."
+    },
+    {
+      "id": "EXC-02",
+      "kind": "excursion",
+      "name": "Glass-bottom boat trip",
+      "island": "Kyranos",
+      "price_pence": 3800,
+      "child_price_pence": 1900,
+      "price_basis": "per person",
+      "min_age": 3,
+      "capacity": 30,
+      "step_free": false,
+      "interests": [
+        "boat",
+        "family"
+      ],
+      "season": {
+        "start": "05-15",
+        "end": "09-30"
+      },
+      "description": "Two hours over the reef, boarding by gangway."
+    },
+    {
+      "id": "EXC-03",
+      "kind": "excursion",
+      "name": "Village cooking class",
+      "island": "Kyranos",
+      "price_pence": 6500,
+      "child_price_pence": 3200,
+      "price_basis": "per person",
+      "min_age": 8,
+      "capacity": 10,
+      "step_free": true,
+      "interests": [
+        "food"
+      ],
+      "season": {
+        "start": "04-15",
+        "end": "10-31"
+      },
+      "description": "Cook and eat four island dishes with a local family."
+    },
+    {
+      "id": "EXC-04",
+      "kind": "excursion",
+      "name": "Sea-kayak morning",
+      "island": "Kyranos",
+      "price_pence": 5500,
+      "child_price_pence": null,
+      "price_basis": "per person",
+      "min_age": 12,
+      "capacity": 8,
+      "step_free": false,
+      "interests": [
+        "watersports"
+      ],
+      "season": {
+        "start": "06-01",
+        "end": "09-15"
+      },
+      "description": "A guided paddle along the cliffs."
+    },
+    {
+      "id": "EXC-05",
+      "kind": "excursion",
+      "name": "Sunset sailing",
+      "island": "Kyranos",
+      "price_pence": 7200,
+      "child_price_pence": 3600,
+      "price_basis": "per person",
+      "min_age": 6,
+      "capacity": 12,
+      "step_free": false,
+      "interests": [
+        "boat"
+      ],
+      "season": {
+        "start": "06-01",
+        "end": "09-30"
+      },
+      "description": "Three hours under sail with drinks at sunset."
+    },
+    {
+      "id": "EXC-06",
+      "kind": "excursion",
+      "name": "Night food walk",
+      "island": "Kyranos",
+      "price_pence": 4200,
+      "child_price_pence": 2100,
+      "price_basis": "per person",
+      "min_age": 0,
+      "capacity": 14,
+      "step_free": true,
+      "interests": [
+        "food",
+        "history"
+      ],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "Taste six stops along the old town lanes, all on the flat."
+    },
+    {
+      "id": "STAY-04",
+      "kind": "stay",
+      "name": "Old Town Guesthouse",
+      "island": "Melidra",
+      "price_pence": 8800,
+      "price_basis": "per room per night",
+      "capacity": 2,
+      "rooms_available": 5,
+      "step_free": false,
+      "interests": [
+        "history"
+      ],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "Rooms in a restored merchant house, reached by stairs."
+    },
+    {
+      "id": "STAY-05",
+      "kind": "stay",
+      "name": "Vineyard Inn",
+      "island": "Melidra",
+      "price_pence": 16500,
+      "price_basis": "per room per night",
+      "capacity": 3,
+      "rooms_available": 4,
+      "step_free": true,
+      "interests": [
+        "wine",
+        "food"
+      ],
+      "season": {
+        "start": "04-15",
+        "end": "10-15"
+      },
+      "description": "Ground-floor rooms among the vines."
+    },
+    {
+      "id": "STAY-06",
+      "kind": "stay",
+      "name": "Hilltop Suites",
+      "island": "Melidra",
+      "price_pence": 21000,
+      "price_basis": "per room per night",
+      "capacity": 2,
+      "rooms_available": 3,
+      "step_free": false,
+      "interests": [
+        "walking"
+      ],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "Suites with views, on a steep lane."
+    },
+    {
+      "id": "XFER-03",
+      "kind": "transfer",
+      "name": "Melidra port transfer",
+      "island": "Melidra",
+      "price_pence": 4000,
+      "price_basis": "per vehicle per journey",
+      "capacity": 4,
+      "step_free": true,
+      "interests": [],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "A car with a fold-out ramp, up to four people."
+    },
+    {
+      "id": "EXC-07",
+      "kind": "excursion",
+      "name": "Citadel guided tour",
+      "island": "Melidra",
+      "price_pence": 3000,
+      "child_price_pence": 1500,
+      "price_basis": "per person",
+      "min_age": 0,
+      "capacity": 25,
+      "step_free": false,
+      "interests": [
+        "history"
+      ],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "Two hours around the ancient citadel walls, with many steps."
+    },
+    {
+      "id": "EXC-08",
+      "kind": "excursion",
+      "name": "Vineyard wine tasting",
+      "island": "Melidra",
+      "price_pence": 4800,
+      "child_price_pence": null,
+      "price_basis": "per person",
+      "min_age": 18,
+      "capacity": 12,
+      "step_free": true,
+      "interests": [
+        "wine"
+      ],
+      "season": {
+        "start": "04-15",
+        "end": "10-15"
+      },
+      "description": "Five island wines with bread and cheese. Adults only."
+    },
+    {
+      "id": "EXC-09",
+      "kind": "excursion",
+      "name": "Gorge walk",
+      "island": "Melidra",
+      "price_pence": 3500,
+      "child_price_pence": 1800,
+      "price_basis": "per person",
+      "min_age": 10,
+      "capacity": 15,
+      "step_free": false,
+      "interests": [
+        "walking",
+        "nature"
+      ],
+      "season": {
+        "start": "04-01",
+        "end": "06-30"
+      },
+      "description": "A five-hour guided walk, closed in the summer heat."
+    },
+    {
+      "id": "EXC-10",
+      "kind": "excursion",
+      "name": "Museum and market morning",
+      "island": "Melidra",
+      "price_pence": 2800,
+      "child_price_pence": 1400,
+      "price_basis": "per person",
+      "min_age": 0,
+      "capacity": 20,
+      "step_free": true,
+      "interests": [
+        "history",
+        "food"
+      ],
+      "season": {
+        "start": "04-01",
+        "end": "10-31"
+      },
+      "description": "The island museum, then the covered market. Step-free throughout."
+    },
+    {
+      "id": "EXC-11",
+      "kind": "excursion",
+      "name": "Olive mill visit",
+      "island": "Melidra",
+      "price_pence": 2200,
+      "child_price_pence": 1100,
+      "price_basis": "per person",
+      "min_age": 0,
+      "capacity": 15,
+      "step_free": true,
+      "interests": [
+        "food",
+        "family"
+      ],
+      "season": {
+        "start": "09-15",
+        "end": "10-31"
+      },
+      "description": "See the harvest pressed, at harvest time only."
+    },
+    {
+      "id": "STAY-07",
+      "kind": "stay",
+      "name": "Cove Cabins",
+      "island": "Pelora",
+      "price_pence": 11000,
+      "price_basis": "per room per night",
+      "capacity": 3,
+      "rooms_available": 6,
+      "step_free": false,
+      "interests": [
+        "beach"
+      ],
+      "season": {
+        "start": "05-15",
+        "end": "09-30"
+      },
+      "description": "Wooden cabins above a quiet cove, reached by a sandy path."
+    },
+    {
+      "id": "STAY-08",
+      "kind": "stay",
+      "name": "Lighthouse House",
+      "island": "Pelora",
+      "price_pence": 26000,
+      "price_basis": "per room per night",
+      "capacity": 5,
+      "rooms_available": 1,
+      "step_free": false,
+      "interests": [
+        "family",
+        "boat"
+      ],
+      "season": {
+        "start": "06-01",
+        "end": "09-15"
+      },
+      "description": "The old keeper's house, for up to five, on two floors."
+    },
+    {
+      "id": "STAY-09",
+      "kind": "stay",
+      "name": "Bay Hotel",
+      "island": "Pelora",
+      "price_pence": 13500,
+      "price_basis": "per room per night",
+      "capacity": 2,
+      "rooms_available": 8,
+      "step_free": true,
+      "interests": [
+        "beach",
+        "diving"
+      ],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "A small hotel on the bay, with a lift and a dive centre."
+    },
+    {
+      "id": "XFER-04",
+      "kind": "transfer",
+      "name": "Pelora port taxi",
+      "island": "Pelora",
+      "price_pence": 3000,
+      "price_basis": "per vehicle per journey",
+      "capacity": 4,
+      "step_free": false,
+      "interests": [],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "A car from the ferry port to your stay, up to four people."
+    },
+    {
+      "id": "XFER-05",
+      "kind": "transfer",
+      "name": "Pelora accessible transfer",
+      "island": "Pelora",
+      "price_pence": 5500,
+      "price_basis": "per vehicle per journey",
+      "capacity": 6,
+      "step_free": true,
+      "interests": [],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "A van with a lift, up to six people."
+    },
+    {
+      "id": "EXC-12",
+      "kind": "excursion",
+      "name": "Try-dive",
+      "island": "Pelora",
+      "price_pence": 8500,
+      "child_price_pence": null,
+      "price_basis": "per person",
+      "min_age": 12,
+      "capacity": 6,
+      "step_free": false,
+      "interests": [
+        "diving"
+      ],
+      "season": {
+        "start": "06-01",
+        "end": "09-30"
+      },
+      "description": "A first dive with an instructor, from age 12."
+    },
+    {
+      "id": "EXC-13",
+      "kind": "excursion",
+      "name": "Snorkel boat",
+      "island": "Pelora",
+      "price_pence": 4500,
+      "child_price_pence": 2200,
+      "price_basis": "per person",
+      "min_age": 6,
+      "capacity": 16,
+      "step_free": false,
+      "interests": [
+        "boat",
+        "beach"
+      ],
+      "season": {
+        "start": "05-15",
+        "end": "09-30"
+      },
+      "description": "Half a day snorkelling from a boat, boarding by ladder."
+    },
+    {
+      "id": "EXC-14",
+      "kind": "excursion",
+      "name": "Round-island cruise",
+      "island": "Pelora",
+      "price_pence": 6000,
+      "child_price_pence": 3000,
+      "price_basis": "per person",
+      "min_age": 0,
+      "capacity": 40,
+      "step_free": true,
+      "interests": [
+        "boat",
+        "family"
+      ],
+      "season": {
+        "start": "05-15",
+        "end": "09-30"
+      },
+      "description": "A full day round the island on a boat with a ramp."
+    },
+    {
+      "id": "EXC-15",
+      "kind": "excursion",
+      "name": "Stargazing evening",
+      "island": "Pelora",
+      "price_pence": 3200,
+      "child_price_pence": 1600,
+      "price_basis": "per person",
+      "min_age": 5,
+      "capacity": 12,
+      "step_free": true,
+      "interests": [
+        "nature"
+      ],
+      "season": {
+        "start": "05-01",
+        "end": "10-15"
+      },
+      "description": "An evening with a telescope on a flat terrace."
+    },
+    {
+      "id": "EXC-16",
+      "kind": "excursion",
+      "name": "Coastal path walk",
+      "island": "Pelora",
+      "price_pence": 2500,
+      "child_price_pence": 1200,
+      "price_basis": "per person",
+      "min_age": 8,
+      "capacity": 12,
+      "step_free": false,
+      "interests": [
+        "walking",
+        "nature"
+      ],
+      "season": {
+        "start": "04-15",
+        "end": "10-15"
+      },
+      "description": "A four-hour walk on a rough cliff path."
+    }
+  ]
+}
