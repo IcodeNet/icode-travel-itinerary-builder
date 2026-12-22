@@ -443,7 +443,7 @@
       "price_pence": 13500,
       "price_basis": "per room per night",
       "capacity": 2,
-      "rooms_available": 8,
+      "rooms_available": 4,
       "step_free": true,
       "interests": [
         "beach",
