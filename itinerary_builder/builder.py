@@ -35,7 +35,8 @@ The JSON object has exactly these keys:
 - "traveller_ages": a list with one whole-number age per traveller; a baby under one is 0
 - "budget_gbp": the whole trip budget in pounds, as a whole number, or null
 - "island": the island the customer names, or null if they do not name one
-- "interests": a list using only these words: {interests}
+- "interests": a list using only these words: {interests}. Use "family" only when they
+  ask for family-friendly activities, not just because they travel as a family
 - "step_free": true if anyone needs step-free access, uses a wheelchair or cannot manage
   stairs; otherwise false
 

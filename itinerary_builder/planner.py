@@ -219,6 +219,7 @@ def plan_trip(brief: Brief, catalogue: Catalogue) -> Plan:
         plan.conflicts.extend(problems.values())
 
     if plan.conflicts:
+        plan.conflicts = list({c.message: c for c in plan.conflicts}.values())  # once each
         return plan
 
     transfer = _cheapest(fitting_transfers)

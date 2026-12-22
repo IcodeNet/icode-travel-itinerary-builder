@@ -36,7 +36,7 @@ KEYWORDS = {
     "beach": ["beach", "sand", "sunbed", "swim"],
     "boat": ["boat", "sailing", "sail ", "cruise"],
     "diving": ["dive", "diving", "scuba"],
-    "family": ["family"],
+    "family": ["family-friendly", "family friendly"],
     "food": ["food", "cooking", "cookery", "cuisine", "foodie"],
     "history": ["history", "historic", "ancient", "museum", "ruins"],
     "nature": ["nature", "stargazing", "stars", "wildlife"],
@@ -69,7 +69,9 @@ def _dates(text: str) -> tuple[date | None, date | None]:
     if len(full) == 1:
         start = _date(*full[0])
         words = "|".join(NUMBER_WORDS)
-        m = re.search(rf"\b(\d+|{words})\s+(nights?|weeks?)\b", t)
+        m = re.search(rf"\b(\d+|{words})\s+(nights?|weeks?)\b|\b(fortnight)\b", t)
+        if start and m and m[3]:
+            return start, start + timedelta(days=14)
         if start and m:
             count = int(m[1]) if m[1].isdigit() else NUMBER_WORDS[m[1]]
             nights = count * 7 if m[2].startswith("week") else count
@@ -80,7 +82,8 @@ def _dates(text: str) -> tuple[date | None, date | None]:
 
 AGE_PATTERNS = [
     re.compile(r"\b(\d{1,2})\s*months?\s*old\b"),               # "10 months old" -> 0
-    re.compile(r"\(\s*(\d{1,3}(?:\s*(?:,|and|&)\s*\d{1,3})*)\s*\)"),  # "(41 and 39)"
+    re.compile(r"\(([\d\s,&a-z-]*\d[\d\s,&a-z-]*)\)"),  # "(41 and 39)", "(37 and a 6-year-old)"
+    re.compile(r"\bwe are (\d{1,3}(?:\s*(?:,|and|&)\s*\d{1,3})+)"),  # "we are 61 and 63"
     re.compile(r"\bages?d?\s+(\d{1,3}(?:\s*(?:,|and|&)\s*\d{1,3})*)"),   # "aged 7", "ages 9 and 12"
     re.compile(r"\b(\d{1,3})[- ]year[- ]olds?\b"),              # "a 9-year-old"
 ]
